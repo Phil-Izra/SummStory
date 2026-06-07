@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "z3UIq+Otpf0=",
+  "success": true,
+  "projectFilePath": "/home/phil/projects/SummStory/SummStory.API/SummStory.csproj",
+  "expectedPackageFiles": [
+    "/home/phil/.nuget/packages/microsoft.aspnetcore.openapi/10.0.8/microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "/home/phil/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
